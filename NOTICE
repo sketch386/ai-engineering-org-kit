@@ -1,0 +1,9 @@
+ai-engineering-org-kit
+Copyright 2026 Lorenzo R
+
+The roles, charter, standards, records, and documentation in this repository
+are licensed under the Apache License, Version 2.0 (see LICENSE).
+
+Some notes and firmware drafts reference or were written against the Berkeley
+Humanoid Lite "Recoil" motor controller firmware (T.K., MIT License). That
+source is not included here. Where a file credits it, the credit applies.

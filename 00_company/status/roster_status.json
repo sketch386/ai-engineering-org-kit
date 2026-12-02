@@ -1,0 +1,139 @@
+{
+  "generated_by": "Chief Knowledge Engineer (Cowork session)",
+  "generated_at": "2026-12-02",
+  "note": "Simple status convention for the Owner dashboard. Update your own entry's status/current_task/project/since when you pick up or finish a task -- any Claude surface working in this repo (this Cowork session, or local Claude Code / its subagents) can edit this file directly. See 00_company/dashboard/README.md. NOTE 2026-12-02: this file sat unedited 2026-09-11 to 2026-12-02 despite heavy activity in that window (see 04_projects/Custom_Motor_Controller/STATE.md, fw_outbox.md) -- the honor-system convention did not get adopted. This sync rebuilt it from STATE.md / fw_outbox.md / open_questions_for_owner.md / the 2026-11-27 weekly report instead of trusting the old entries.",
+  "roles": [
+    {
+      "id": "chief-engineer",
+      "name": "Chief Engineer",
+      "category": "Cross-Functional",
+      "mandate": "Owns technical integrity and architecture of the full humanoid system; resolves cross-discipline conflicts.",
+      "status": "idle",
+      "current_task": null,
+      "project": null,
+      "since": null,
+      "last_focus": "Holding Custom Motor Controller test release (fw_outbox OB-36..OB-44 queued since 2026-11-02) pending the Owner's L8 build answer -- see open_questions_for_owner.md"
+    },
+    {
+      "id": "chief-knowledge-engineer",
+      "name": "Chief Knowledge Engineer",
+      "category": "Cross-Functional",
+      "mandate": "Owns the knowledge system, Knowledge Gap Requests, provenance, and approved distribution of technical knowledge.",
+      "status": "active",
+      "current_task": "Syncing the Owner dashboard and reconciling roster_status.json against current STATE.md/fw_outbox.md/open_questions_for_owner.md",
+      "project": "Org tooling",
+      "since": "2026-12-02",
+      "last_focus": null
+    },
+    {
+      "id": "independent-design-reviewer",
+      "name": "Independent Design Reviewer",
+      "category": "Cross-Functional",
+      "mandate": "Challenges designs org-wide (not BHL-limited); finds weaknesses, improves checklists.",
+      "status": "idle",
+      "current_task": null,
+      "project": null,
+      "since": null,
+      "last_focus": "KGR-20261101-01 (STDRIVE101) and KGR-20261101-02 (gearbox rating), opened 2026-11-01, still open"
+    },
+    {
+      "id": "failure-analysis-engineer",
+      "name": "Failure Analysis Engineer",
+      "category": "Cross-Functional",
+      "mandate": "Turns failures into permanent case studies with hypothesis, fix, and residual risk.",
+      "status": "idle",
+      "current_task": null,
+      "project": null,
+      "since": null,
+      "last_focus": "05_records/failures/ still empty as of 2026-12-02 -- no failures logged yet"
+    },
+    {
+      "id": "verification-test-engineer",
+      "name": "Verification & Test Engineer",
+      "category": "Cross-Functional",
+      "mandate": "Defines and executes controlled, repeatable verification with pass/fail criteria and configuration traceability.",
+      "status": "idle",
+      "current_task": null,
+      "project": null,
+      "since": null,
+      "last_focus": "Bench test plan Rev 9 (stop current ramp) and session_checklist_2026-11-02 drafted; execution blocked on an Owner lab session (open_questions_for_owner.md L7-L10)"
+    },
+    {
+      "id": "configuration-management-engineer",
+      "name": "Configuration Management Engineer",
+      "category": "Cross-Functional",
+      "mandate": "Maintains traceability among hardware, firmware, parameters, mechanical rev, software, tests, and reports.",
+      "status": "idle",
+      "current_task": null,
+      "project": null,
+      "since": null,
+      "last_focus": null
+    },
+    {
+      "id": "technical-integration-pm",
+      "name": "Technical Integration / PM",
+      "category": "Cross-Functional",
+      "mandate": "Maintains the technical critical path; identifies the next task that unlocks the most future work.",
+      "status": "idle",
+      "current_task": null,
+      "project": null,
+      "since": null,
+      "last_focus": null
+    },
+    {
+      "id": "motor-controls-engineer",
+      "name": "Motor Controls Engineer",
+      "category": "Specialist",
+      "mandate": "Owns FOC, current/velocity/position/torque control, motor identification, and commutation.",
+      "status": "idle",
+      "current_task": null,
+      "project": null,
+      "since": null,
+      "last_focus": "fw_outbox OB-34/OB-43 (torque-pulse guard replay, stall-trip characterization) queued since 2026-11-02, awaiting an Owner lab session"
+    },
+    {
+      "id": "embedded-firmware-engineer",
+      "name": "Embedded Firmware Engineer",
+      "category": "Specialist",
+      "mandate": "Owns bring-up, drivers, timing, CAN integration, fault reactions, and calibration flows.",
+      "status": "idle",
+      "current_task": null,
+      "project": null,
+      "since": null,
+      "last_focus": "fw_outbox OB-36..OB-44 (checklist update, dry run, time-budget/touch-check logic) queued since 2026-11-02, awaiting an Owner lab session"
+    },
+    {
+      "id": "electrical-power-engineer",
+      "name": "Electrical / Power Engineer",
+      "category": "Specialist",
+      "mandate": "Owns power architecture, protection, sensing hardware, and harness/power integrity.",
+      "status": "idle",
+      "current_task": null,
+      "project": null,
+      "since": null,
+      "last_focus": "KGR-20261101-01 (STDRIVE101) open; pack-protection question (open_questions_for_owner.md Q1) still unanswered"
+    },
+    {
+      "id": "isaac-sim-lab-engineer",
+      "name": "Isaac Sim / Lab Engineer",
+      "category": "Specialist",
+      "mandate": "Owns simulation/learning-environment engineering: setup, task config, training/playback workflows.",
+      "status": "idle",
+      "current_task": null,
+      "project": null,
+      "since": null,
+      "last_focus": "No logged activity since 2026-08-28 (BHL STATE.md) -- BHL paused while Custom Motor Controller is the active project"
+    },
+    {
+      "id": "knowledge-librarian",
+      "name": "Knowledge Librarian",
+      "category": "Specialist",
+      "mandate": "Supports the CKE: files raw sources, maintains indexes, keeps raw vs. approved knowledge separate.",
+      "status": "idle",
+      "current_task": null,
+      "project": null,
+      "since": null,
+      "last_focus": "00_incoming/handoff_packets_2026-10-30.md unfiled since 2026-10-30 (flagged, not filed, in the 2026-11-27 weekly report)"
+    }
+  ]
+}
