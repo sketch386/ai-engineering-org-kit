@@ -6,6 +6,22 @@ This is the companion to [`agentic-fw-verification`](https://github.com/sketch38
 
 > **Status:** a trimmed snapshot of a private working library, shared as-is. It is a record of one person's process, not a framework you can install. The bench evidence covers the no-load bench only.
 
+![AI engineering org: roles and escalation](docs/images/org_roles.png)
+
+*Who decides what, and what happens at low confidence. The escalation flow is a written protocol, not code.*
+
+## The owner's view
+
+The roles read and write a shared library. The owner's console is a small dashboard over it: which role is active, and what the human must answer. Testing sat paused for 29 days waiting on one owner answer (L8, a gearbox build confirmation), and the console shows it.
+
+![Owner Console overview](docs/images/owner_console_overview.png)
+
+![L8 gearbox build confirmation, the blocker](docs/images/owner_console_l8_blocker.png)
+
+![Cross-functional roles](docs/images/org_roles_cross_functional.png)
+
+![Specialist roles](docs/images/org_roles_specialist.png)
+
 ## What is here
 
 | Path | What it holds |
